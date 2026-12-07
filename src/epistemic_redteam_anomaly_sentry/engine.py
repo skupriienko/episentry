@@ -254,7 +254,7 @@ def evaluate_anomaly_ledger(
 
 
 # ---------------------------------------------------------------------------
-# Module 5: YELLOW #76 Morgenstern (Minimax Sensitivity Scorer)
+# Module 5: Morgenstern (Minimax Sensitivity Scorer)
 # ---------------------------------------------------------------------------
 def score_morgenstern_minimax(payoff_matrix: tuple[tuple[float, ...], ...]) -> MorgensternReport:
     """Compute minimax regret and worst-case payoff under adversarial perturbations."""
