@@ -8,7 +8,7 @@ import hmac
 import json
 from typing import Any
 
-from epistemic_redteam_anomaly_sentry.models import (
+from episentry.models import (
     AbuseCase,
     AnomalyLedgerReport,
     AnomalyRecord,
@@ -19,7 +19,7 @@ from epistemic_redteam_anomaly_sentry.models import (
     SleepingAgentFinding,
 )
 
-ENGINE_VERSION = "0.1.0"
+ENGINE_VERSION = "0.1.1"
 
 _TIER_WEIGHTS: dict[str, float] = {
     "PRIMARY": 1.0,

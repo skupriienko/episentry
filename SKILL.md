@@ -1,18 +1,18 @@
 ---
-name: epistemic-redteam-anomaly-sentry
+name: episentry
 description: Run epistemic citation Geiger counter, Black-Mirror red-team matrix, sleeping-agent AST scanner, Kuhn anomaly ledger, and Morgenstern minimax scorer.
 ---
 
-# epistemic-redteam-anomaly-sentry Skill
+# episentry Skill
 
 Zero-dependency 5-module epistemic hygiene & adversarial security suite.
 
 ## Commands
 
-- `epistemic-redteam-anomaly-sentry scan-ast <file.py>` — Scan Python AST for dormant triggers/backdoors.
-- `epistemic-redteam-anomaly-sentry geiger <claims.json>` — Score primary-source citation credibility.
-- `epistemic-redteam-anomaly-sentry redteam <spec.json>` — Compile Black-Mirror abuse-case matrix.
-- `epistemic-redteam-anomaly-sentry-mcp` — Run MCP 2026-07-28 stdio JSON-RPC 2.0 server (4 MiB guard).
+- `episentry scan-ast <file.py>` — Scan Python AST for dormant triggers/backdoors.
+- `episentry geiger <claims.json>` — Score primary-source citation credibility.
+- `episentry redteam <spec.json>` — Compile Black-Mirror abuse-case matrix.
+- `episentry-mcp` — Run MCP 2026-07-28 stdio JSON-RPC 2.0 server (4 MiB guard).
 
 ## Modules
 

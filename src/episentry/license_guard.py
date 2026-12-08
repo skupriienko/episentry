@@ -1,4 +1,4 @@
-"""Zero-dependency commercial license guard for epistemic-redteam-anomaly-sentry."""
+"""Zero-dependency commercial license guard for episentry."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ class LicenseStatus:
 
 def default_license_path() -> Path:
     """Return default user-scoped license key path under Path.home()."""
-    return Path.home() / ".epistemic-redteam-anomaly-sentry" / "license.key"
+    return Path.home() / ".episentry" / "license.key"
 
 
 def is_valid_license_format(token: str) -> bool:

@@ -2,18 +2,18 @@
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/epistemic-redteam-anomaly-sentry"
+Repository = "https://github.com/skupriienko/episentry"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/epistemic-redteam-anomaly-sentry/issues"
+Issues = "https://github.com/skupriienko/episentry/issues"
 
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "epistemic-redteam-anomaly-sentry"
-version = "0.1.0"
-description = "Zero-dependency 5-Module Epistemic Hygiene & Adversarial Security Suite: Epistemic Sentry, Red-Team Abuse Matrix, Sleeping-Agent AST Scanner, Kuhn Anomaly Archivist & Morgenstern Minimax Scorer"
+name = "episentry"
+version = "0.1.1"
+description = "Catch ungrounded claims, sleeping-agent AST triggers, and worst-case adversarial exposure before deployment with zero-dependency epistemic Geiger scoring, STRIDE red-team matrices, and Morgenstern minimax regret."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -55,14 +55,14 @@ dev = [
 ]
 
 [project.scripts]
-epistemic-redteam-anomaly-sentry = "epistemic_redteam_anomaly_sentry.cli:main"
-epistemic-redteam-anomaly-sentry-mcp = "epistemic_redteam_anomaly_sentry.mcp_server:main"
+episentry = "episentry.cli:main"
+episentry-mcp = "episentry.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-epistemic_redteam_anomaly_sentry = ["py.typed"]
+episentry = ["py.typed"]
 
 [tool.ruff]
 target-version = "py311"
@@ -80,3 +80,7 @@ warn_unused_configs = true
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra"
+
+[tool.mutmut]
+paths_to_mutate = ["src/episentry"]
+tests_dir = ["tests"]

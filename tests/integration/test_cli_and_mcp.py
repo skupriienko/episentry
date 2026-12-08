@@ -6,8 +6,8 @@ import io
 import json
 from pathlib import Path
 
-from epistemic_redteam_anomaly_sentry.cli import main as cli_main
-from epistemic_redteam_anomaly_sentry.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from episentry.cli import main as cli_main
+from episentry.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 
 def test_integration_cli_scan_ast_and_geiger(tmp_path: Path, capsys: object) -> None:

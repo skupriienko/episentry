@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for epistemic-redteam-anomaly-sentry."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for episentry."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import json
 import sys
 from typing import Any, BinaryIO
 
-from epistemic_redteam_anomaly_sentry.engine import (
+from episentry.engine import (
     ENGINE_VERSION,
     compile_redteam_matrix,
     compute_canonical_receipt,
@@ -15,8 +15,8 @@ from epistemic_redteam_anomaly_sentry.engine import (
     scan_sleeping_agent_ast,
     score_morgenstern_minimax,
 )
-from epistemic_redteam_anomaly_sentry.license_guard import LicenseError, require_license
-from epistemic_redteam_anomaly_sentry.models import (
+from episentry.license_guard import LicenseError, require_license
+from episentry.models import (
     AnomalyKind,
     AnomalyRecord,
     ClaimEvidence,
@@ -175,7 +175,7 @@ def handle_jsonrpc_request(request: dict[str, Any]) -> dict[str, Any] | None:
                 "protocolVersion": MCP_PROTOCOL_VERSION,
                 "capabilities": {"tools": {"listChanged": False}},
                 "serverInfo": {
-                    "name": "epistemic-redteam-anomaly-sentry-mcp",
+                    "name": "episentry-mcp",
                     "version": ENGINE_VERSION,
                 },
             },

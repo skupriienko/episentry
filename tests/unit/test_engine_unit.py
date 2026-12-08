@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from epistemic_redteam_anomaly_sentry.engine import (
+from episentry.engine import (
     compile_redteam_matrix,
     compute_canonical_receipt,
     evaluate_anomaly_ledger,
@@ -15,12 +15,12 @@ from epistemic_redteam_anomaly_sentry.engine import (
     score_morgenstern_minimax,
     verify_canonical_receipt,
 )
-from epistemic_redteam_anomaly_sentry.license_guard import (
+from episentry.license_guard import (
     LicenseError,
     check_license,
     require_license,
 )
-from epistemic_redteam_anomaly_sentry.models import AnomalyRecord, ClaimEvidence
+from episentry.models import AnomalyRecord, ClaimEvidence
 
 
 def test_epistemic_geiger_scoring_and_alert() -> None:

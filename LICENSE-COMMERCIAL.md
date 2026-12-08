@@ -1,11 +1,11 @@
 # Commercial License & Community Grant (`LICENSE-COMMERCIAL.md`)
 
-**Copyright (c) 2026 Serhii Kupriienko (`epistemic-redteam-anomaly-sentry`). All rights reserved.**
+**Copyright (c) 2026 Serhii Kupriienko (`episentry`). All rights reserved.**
 
 This repository operates under an **Open-Core Dual-Contour Model** combining an open-source core (**`Apache-2.0`**, [`LICENSE`](LICENSE)) with a commercial **Common Paper Software License Agreement (Version 1.0)** Cover Page and Security Additional Conditions (`$189/mo` Enterprise tier).
 
 ## 1. Permanently Open-Source Core (`Apache-2.0`)
-- Local CLI (`epistemic-redteam-anomaly-sentry geiger`, `redteam`, `scan-ast`, `morgenstern`)
+- Local CLI (`episentry geiger`, `redteam`, `scan-ast`, `morgenstern`)
 - Stateless 5-module epistemic & adversarial security engine (`engine.py`)
 - Canonical SHA-256 audit receipt generator and verifier
 

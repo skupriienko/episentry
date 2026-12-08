@@ -1,6 +1,6 @@
 """Epistemic Hygiene & Adversarial Security 5-Module Suite."""
 
-from epistemic_redteam_anomaly_sentry.engine import (
+from episentry.engine import (
     ENGINE_VERSION,
     compile_redteam_matrix,
     compute_canonical_receipt,
@@ -10,13 +10,13 @@ from epistemic_redteam_anomaly_sentry.engine import (
     score_morgenstern_minimax,
     verify_canonical_receipt,
 )
-from epistemic_redteam_anomaly_sentry.license_guard import (
+from episentry.license_guard import (
     LicenseError,
     LicenseStatus,
     check_license,
     require_license,
 )
-from epistemic_redteam_anomaly_sentry.models import (
+from episentry.models import (
     AbuseCase,
     AnomalyKind,
     AnomalyLedgerReport,
@@ -53,3 +53,5 @@ __all__ = [
     "score_morgenstern_minimax",
     "verify_canonical_receipt",
 ]
+
+__version__ = "0.1.1"

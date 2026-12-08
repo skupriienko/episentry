@@ -1,4 +1,4 @@
-"""Command-line interface for epistemic-redteam-anomaly-sentry."""
+"""Command-line interface for episentry."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-from epistemic_redteam_anomaly_sentry.engine import (
+from episentry.engine import (
     ENGINE_VERSION,
     compile_redteam_matrix,
     compute_canonical_receipt,
@@ -15,8 +15,8 @@ from epistemic_redteam_anomaly_sentry.engine import (
     scan_sleeping_agent_ast,
     score_morgenstern_minimax,
 )
-from epistemic_redteam_anomaly_sentry.license_guard import LicenseError, require_license
-from epistemic_redteam_anomaly_sentry.models import ClaimEvidence, SourceTier
+from episentry.license_guard import LicenseError, require_license
+from episentry.models import ClaimEvidence, SourceTier
 
 
 def _parse_tier(raw: str) -> SourceTier:
@@ -35,7 +35,7 @@ def _parse_tier(raw: str) -> SourceTier:
 def build_parser() -> argparse.ArgumentParser:
     """Build the CLI argument parser."""
     parser = argparse.ArgumentParser(
-        prog="epistemic-redteam-anomaly-sentry",
+        prog="episentry",
         description="5-Module Epistemic Hygiene & Adversarial Security Suite",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {ENGINE_VERSION}")

@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
-from epistemic_redteam_anomaly_sentry.engine import (
+from episentry.engine import (
     compute_canonical_receipt,
     evaluate_epistemic_geiger,
     scan_sleeping_agent_ast,
 )
-from epistemic_redteam_anomaly_sentry.models import ClaimEvidence
+from episentry.models import ClaimEvidence
 
 
 def test_mutation_dropping_citation_uri_triggers_geiger_alert() -> None:

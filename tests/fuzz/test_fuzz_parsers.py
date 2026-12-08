@@ -8,11 +8,11 @@ import string
 
 import pytest
 
-from epistemic_redteam_anomaly_sentry.engine import (
+from episentry.engine import (
     scan_sleeping_agent_ast,
     score_morgenstern_minimax,
 )
-from epistemic_redteam_anomaly_sentry.mcp_server import MAX_MESSAGE_BYTES, serve_stdio
+from episentry.mcp_server import MAX_MESSAGE_BYTES, serve_stdio
 
 
 def test_fuzz_invalid_python_raises_value_error() -> None:

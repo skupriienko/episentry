@@ -4,12 +4,12 @@ from __future__ import annotations
 
 import random
 
-from epistemic_redteam_anomaly_sentry.engine import (
+from episentry.engine import (
     compute_canonical_receipt,
     evaluate_epistemic_geiger,
     score_morgenstern_minimax,
 )
-from epistemic_redteam_anomaly_sentry.models import ClaimEvidence
+from episentry.models import ClaimEvidence
 
 
 def test_property_geiger_score_bounded_in_zero_one() -> None:
