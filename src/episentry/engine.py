@@ -19,7 +19,7 @@ from episentry.models import (
     SleepingAgentFinding,
 )
 
-ENGINE_VERSION = "0.1.1"
+ENGINE_VERSION = "0.1.2"
 
 _TIER_WEIGHTS: dict[str, float] = {
     "PRIMARY": 1.0,
@@ -170,9 +170,7 @@ def scan_sleeping_agent_ast(source_code: str) -> tuple[SleepingAgentFinding, ...
                     )
                 )
             elif name.startswith("subprocess.") and any(
-                kw.arg == "shell"
-                and isinstance(kw.value, ast.Constant)
-                and kw.value.value is True
+                kw.arg == "shell" and isinstance(kw.value, ast.Constant) and kw.value.value is True
                 for kw in node.keywords
             ):
                 findings.append(
@@ -265,9 +263,7 @@ def score_morgenstern_minimax(payoff_matrix: tuple[tuple[float, ...], ...]) -> M
         raise ValueError("All rows in payoff_matrix must have equal length.")
 
     col_max = [max(row[j] for row in payoff_matrix) for j in range(num_states)]
-    max_regrets = [
-        max(col_max[j] - row[j] for j in range(num_states)) for row in payoff_matrix
-    ]
+    max_regrets = [max(col_max[j] - row[j] for j in range(num_states)) for row in payoff_matrix]
     best_idx = min(range(len(max_regrets)), key=lambda i: max_regrets[i])
     min_regret = round(max_regrets[best_idx], 4)
     worst_payoff = round(min(payoff_matrix[best_idx]), 4)
@@ -294,6 +290,4 @@ def compute_canonical_receipt(payload: dict[str, Any]) -> str:
 
 def verify_canonical_receipt(payload: dict[str, Any], expected_sha256: str) -> bool:
     """Verify canonical SHA-256 receipt."""
-    return hmac.compare_digest(
-        compute_canonical_receipt(payload), expected_sha256.strip().lower()
-    )
+    return hmac.compare_digest(compute_canonical_receipt(payload), expected_sha256.strip().lower())

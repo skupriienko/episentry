@@ -54,4 +54,4 @@ __all__ = [
     "verify_canonical_receipt",
 ]
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"

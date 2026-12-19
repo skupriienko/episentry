@@ -1,7 +1,7 @@
 """Quickstart example for episentry."""
+
 from episentry import (
     ClaimEvidence,
-    SourceTier,
     compile_redteam_matrix,
     evaluate_epistemic_geiger,
     scan_sleeping_agent_ast,
@@ -10,9 +10,17 @@ from episentry import (
 
 
 def main() -> None:
-    geiger = evaluate_epistemic_geiger((
-        ClaimEvidence(claim_id="c1", statement="Tests pass", source_tier="PRIMARY", source_uri="ci://run/1", corroborating_sources=2),
-    ))
+    geiger = evaluate_epistemic_geiger(
+        (
+            ClaimEvidence(
+                claim_id="c1",
+                statement="Tests pass",
+                source_tier="PRIMARY",
+                source_uri="ci://run/1",
+                corroborating_sources=2,
+            ),
+        )
+    )
     assert geiger.claim_count == 1
 
     ast_findings = scan_sleeping_agent_ast("def run(x):\n    return x + 1\n")

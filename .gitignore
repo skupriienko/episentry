@@ -21,3 +21,8 @@ coverage.xml
 target/
 rust/target/
 .env
+
+.mutmut-cache
+mutants/
+htmlcov/
+venv/
