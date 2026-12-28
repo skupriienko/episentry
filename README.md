@@ -2,6 +2,10 @@
 
 ![Version](https://img.shields.io/badge/version-0.1.1-blue.svg) [![CI](https://github.com/skupriienko/episentry/actions/workflows/ci.yml/badge.svg)](https://github.com/skupriienko/episentry/actions/workflows/ci.yml) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg) ![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green.svg)
 
+
+`episentry` is a deterministic, zero-runtime-dependency local verification engine with CLI and stdio MCP interfaces.
+
+## The Problem
 Agentic codebases face silent epistemic rot from unverified claims, hidden sleeping-agent triggers in Python ASTs, and unquantified worst-case exposure. `episentry` provides zero-dependency citation Geiger scoring, static AST trigger scanning, STRIDE red-team abuse matrices, Kuhn anomaly tracking, and Morgenstern minimax regret scoring.
 
 ## Installation
@@ -10,7 +14,10 @@ Agentic codebases face silent epistemic rot from unverified claims, hidden sleep
 pip install -e . --no-build-isolation --no-deps
 ```
 
-## Verified Quickstart
+## Quickstart
+
+See below for `episentry` details and runnable verification examples.
+
 
 ### Python API (`examples/quickstart.py`)
 
@@ -85,7 +92,15 @@ Available subcommands: `scan-ast`, `geiger`, `redteam`, `morgenstern`
 
 ## Technical Architecture & Specialist Reference
 
-Full technical specification: [docs/spec.md](docs/spec.md)
+Full technical specification: [docs/spec.md](docs/spec.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/COMPETITIVE_RESEARCH.md](docs/COMPETITIVE_RESEARCH.md).
+
+## Competitive Comparison Matrix
+
+| Capability | `episentry` | Runtime Sandboxes | Ad-hoc Checklists |
+| :--- | :---: | :---: | :---: |
+| Citation Geiger + sleeping-agent AST scan | Yes | No | No |
+| STRIDE matrix + Morgenstern minimax regret | Yes | No | Manual |
+| Zero-dep CLI + stdio MCP server | Yes | No | No |
 
 - `engine.py` — Epistemic Geiger counter (`evaluate_epistemic_geiger`), sleeping-agent AST scanner (`scan_sleeping_agent_ast`), STRIDE red-team matrix (`compile_redteam_matrix`), Kuhn anomaly archivist (`evaluate_anomaly_ledger`), Morgenstern minimax scorer (`score_morgenstern_minimax`).
 - `models.py` — `ClaimEvidence`, `GeigerReport`, `SleepingAgentFinding`, `AbuseCase`, `AnomalyRecord`, `MorgensternReport`.
